@@ -36,6 +36,12 @@ export const config = {
             appName: "Bebbi Bot",
         },
         {
+            relativePath: "anonymate",
+            to: "https://bs-uebersetzer.kdkp.intranet.bs.ch",
+            checkUrl: "https://bs-uebersetzer.kdkp.intranet.bs.ch/api/ping",
+            appName: "AnonyMate"
+        },
+        {
             relativePath: "extern",
             to: "https://extern.kdkp.intranet.bs.ch",
             checkUrl: "https://no-exist/api/ping",

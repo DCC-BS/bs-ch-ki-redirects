@@ -1,0 +1,13 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
+[tools]
+node = "22" # matches engines "^20.19.0 || >=22.12.0" and the CI matrix (22.x)
+
+[tasks.dev]
+description = "Start the Vite dev server"
+run = "npm run dev"
+
+[tasks.build]
+description = "Type-check, build for production, and copy .htaccess into dist/"
+run = "npm run build"
+
