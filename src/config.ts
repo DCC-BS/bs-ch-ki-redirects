@@ -42,6 +42,12 @@ export const config = {
             appName: "AnonyMate"
         },
         {
+            relativePath: "governance",
+            to: "https://chat.kdkp.intranet.bs.ch/bebbi-bot/governance",
+            checkUrl: "https://chat.kdkp.intranet.bs.ch/health",
+            appName: "Bebbi Bot Governance Manager"
+        },
+        {
             relativePath: "extern",
             to: "https://extern.kdkp.intranet.bs.ch",
             checkUrl: "https://no-exist/api/ping",
